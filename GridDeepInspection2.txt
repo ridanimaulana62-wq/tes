@@ -1,0 +1,2607 @@
+=== GROWBLOX GRID DEEP INSPECTION 2 ===
+TIME: 2026-12-25 21:25:42
+CANDIDATES FOUND: 8
+
+========== CANDIDATE 1 ==========
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK
+CLASS: Frame
+ABS POS: -41.0, -58.0 | SIZE: 957.7, 420.4
+DESCENDANT IMAGE COUNT: 465
+--- DIRECT CHILDREN ---
+[1] JdeekV9TRP4 | Frame | Images: 107
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4
+CLASS: Frame
+ABS POS: -41.0, -58.0 | SIZE: 957.7, 420.4
+[2] o9zbVJFD1 | Frame | Images: 356
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1
+CLASS: Frame
+ABS POS: -41.0, -58.0 | SIZE: 957.7, 420.4
+[3] pU9sHy8rE3 | Frame | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.pU9sHy8rE3
+CLASS: Frame
+ABS POS: -41.0, -58.0 | SIZE: 957.7, 420.4
+[4] CGqxD7zNWjxc | Frame | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.CGqxD7zNWjxc
+CLASS: Frame
+ABS POS: -41.0, -58.0 | SIZE: 957.7, 420.4
+[5] SecretDark | Frame | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.SecretDark
+CLASS: Frame
+ABS POS: -41.0, -58.0 | SIZE: 957.7, 420.4
+[6] SecretDeep | Frame | Images: 1
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.SecretDeep
+CLASS: Frame
+ABS POS: -41.0, -58.0 | SIZE: 0.0, 0.0
+[7] SecretSea | Frame | Images: 1
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.SecretSea
+CLASS: Frame
+ABS POS: -41.0, -58.0 | SIZE: 0.0, 0.0
+[8] SecretSplash | Frame | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.SecretSplash
+CLASS: Frame
+ABS POS: -41.0, -58.0 | SIZE: 957.7, 420.4
+[9] SecretRain | Frame | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.SecretRain
+CLASS: Frame
+ABS POS: -41.0, -58.0 | SIZE: 957.7, 420.4
+[10] SecretBolt | Frame | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.SecretBolt
+CLASS: Frame
+ABS POS: -41.0, -58.0 | SIZE: 957.7, 420.4
+[11] SecretFlash | Frame | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.SecretFlash
+CLASS: Frame
+ABS POS: -41.0, -58.0 | SIZE: 957.7, 420.4
+--- IMAGE OBJECTS ---
+[1] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.FishShadow.Base | POS -3338.0,-2216.0 | SIZE 64.0,64.0 | Z 986 | IMAGE rbxassetid://78831763316533
+[2] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.FishShadow.Over | POS -3338.0,-2216.0 | SIZE 64.0,64.0 | Z 986 | IMAGE 
+[3] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.FishBait.Over | POS -3323.5,-2201.5 | SIZE 35.0,35.0 | Z 983 | IMAGE 
+[4] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.FishBait.Base | POS -3323.5,-2201.5 | SIZE 35.0,35.0 | Z 983 | IMAGE 
+[5] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.NdvA7Cs99t | POS -3306.0,-2184.0 | SIZE 0.0,0.0 | Z 50 | IMAGE rbxassetid://78020261996809
+[6] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.lBDUPEsXlnVM.YisjtszUTb4 | POS -3306.0,-2184.0 | SIZE 712.0,600.0 | Z 51 | IMAGE 
+[7] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.cQul4RORqR | POS -3306.0,-2184.0 | SIZE 36.0,36.0 | Z 5 | IMAGE 
+[8] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.tmPae1Bjkdqn | POS -3306.0,-2184.0 | SIZE 36.0,36.0 | Z 5 | IMAGE 
+[9] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.e4Nt4biUZS | POS -3306.0,-2184.0 | SIZE 36.0,36.0 | Z 5 | IMAGE 
+[10] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.rdFXPmoynR | POS -3306.0,-2184.0 | SIZE 64.0,64.0 | Z 5 | IMAGE 
+[11] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.lBDUPEsXlnVM.sozGD1Yi0z0 | POS -3306.0,-2184.0 | SIZE 712.0,600.0 | Z 53 | IMAGE 
+[12] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.lBDUPEsXlnVM.X3T1oIsFCSn | POS -3306.0,-2184.0 | SIZE 712.0,600.0 | Z 52 | IMAGE 
+[13] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.UnAzXX2GWZd | POS -3306.0,-2184.0 | SIZE 64.0,64.0 | Z 5 | IMAGE 
+[14] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.Icon.Base | POS -3306.0,-2184.0 | SIZE 64.0,64.0 | Z 6 | IMAGE rbxassetid://82799209779866
+[15] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.Icon.Over | POS -3306.0,-2184.0 | SIZE 64.0,64.0 | Z 6 | IMAGE 
+[16] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.lBDUPEsXlnVM | POS -3306.0,-2184.0 | SIZE 712.0,600.0 | Z 50 | IMAGE 
+[17] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.ZR6uDJkbua.rvAqwjIKSqO4 | POS 70.0,-192.0 | SIZE 64.0,64.0 | Z 914 | IMAGE 
+[18] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.kyDb4LzPOVZ.y48t2pJW2o | POS 102.0,-192.0 | SIZE 64.0,64.0 | Z 914 | IMAGE 
+[19] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.kJLXDgy3Wqv.FjMu8mpPOp.RLfMr6TRf0Sw | POS 66.0,-186.0 | SIZE 64.0,64.0 | Z 3 | IMAGE 
+[20] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.CgBSXxDuei.mj5vhgxym.Gd8OamerYM | POS 98.0,-186.0 | SIZE 64.0,64.0 | Z 3 | IMAGE 
+[21] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.ZR6uDJkbua.XUnLiZsEQOSd | POS 102.0,-160.0 | SIZE 0.0,0.0 | Z 914 | IMAGE rbxassetid://105040257310758
+[22] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.ZR6uDJkbua.Cil2BtCrKz | POS 102.0,-160.0 | SIZE 0.0,0.0 | Z 914 | IMAGE rbxassetid://105040257310758
+[23] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.kyDb4LzPOVZ.sLgMcZCWW3P | POS 134.0,-160.0 | SIZE 0.0,0.0 | Z 914 | IMAGE rbxassetid://105040257310758
+[24] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.kyDb4LzPOVZ.yJZGA4vgtGl | POS 134.0,-160.0 | SIZE 0.0,0.0 | Z 914 | IMAGE rbxassetid://105040257310758
+[25] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.kJLXDgy3Wqv.FjMu8mpPOp.dlECPSbcj | POS 98.0,-154.0 | SIZE 0.0,0.0 | Z 3 | IMAGE rbxassetid://105040257310758
+[26] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.kJLXDgy3Wqv.FjMu8mpPOp.Qr8rs1HYn | POS 98.0,-154.0 | SIZE 0.0,0.0 | Z 3 | IMAGE rbxassetid://105040257310758
+[27] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.CgBSXxDuei.mj5vhgxym.PycXHd5O3 | POS 130.0,-154.0 | SIZE 0.0,0.0 | Z 3 | IMAGE rbxassetid://105040257310758
+[28] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.CgBSXxDuei.mj5vhgxym.qZUSN2SiZnj | POS 130.0,-154.0 | SIZE 0.0,0.0 | Z 3 | IMAGE rbxassetid://105040257310758
+[29] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.V6kX6E99m | POS -73.0,-122.0 | SIZE 64.0,64.0 | Z 920 | IMAGE 
+[30] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.fLkl5jUqZn | POS -73.0,-122.0 | SIZE 64.0,64.0 | Z 3 | IMAGE 
+[31] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.NQbF38di0942 | POS -73.0,-90.0 | SIZE 64.0,64.0 | Z 1015 | IMAGE rbxassetid://137922727001498
+[32] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.NQbF38di0942 | POS -73.0,-90.0 | SIZE 64.0,64.0 | Z 1015 | IMAGE rbxassetid://137922727001498
+[33] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.F7UucyGLmyd6.n4KDvwESp | POS -73.0,-90.0 | SIZE 64.0,64.0 | Z 1015 | IMAGE rbxassetid://137922727001498
+[34] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.NQbF38di0942 | POS -73.0,-90.0 | SIZE 64.0,64.0 | Z 1015 | IMAGE rbxassetid://137922727001498
+[35] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.hrZ0SwOdUS | POS -73.0,-90.0 | SIZE 64.0,64.0 | Z 1015 | IMAGE rbxassetid://137922727001498
+[36] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.FYe474JRwJ | POS -73.0,-90.0 | SIZE 64.0,64.0 | Z 1018 | IMAGE rbxassetid://92982263776703
+[37] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.pLm8j0SigAYR | POS -73.0,-90.0 | SIZE 64.0,64.0 | Z 1016 | IMAGE rbxassetid://137922727001498
+[38] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 633.5,-61.9 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[39] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 580.0,-61.5 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[40] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 416.4,-58.6 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[41] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS -62.0,-58.0 | SIZE 672.0,42.0 | Z 1 | IMAGE rbxassetid://98067033205332
+[42] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.SecretDeep.ImageLabel | POS -41.0,-58.0 | SIZE 0.0,0.0 | Z 3 | IMAGE 
+[43] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS -41.0,-58.0 | SIZE 957.7,420.4 | Z 1 | IMAGE 
+[44] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.KfrMN7Ih2egy.DKhjPTIXKtg | POS -41.0,-58.0 | SIZE 0.0,0.0 | Z 1016 | IMAGE 
+[45] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.KfrMN7Ih2egy.V390oWRxnz | POS -41.0,-58.0 | SIZE 0.0,0.0 | Z 1014 | IMAGE rbxassetid://106741440074981
+[46] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS -41.0,-58.0 | SIZE 0.0,0.0 | Z 1 | IMAGE rbxassetid://111588880579840
+[47] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.SecretSea.ImageLabel | POS -41.0,-58.0 | SIZE 0.0,0.0 | Z 4 | IMAGE 
+[48] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS -41.0,-58.0 | SIZE 957.7,420.4 | Z 1 | IMAGE 
+[49] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 610.0,-58.0 | SIZE 672.0,42.0 | Z 1 | IMAGE rbxassetid://98067033205332
+[50] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 1282.0,-58.0 | SIZE 672.0,42.0 | Z 1 | IMAGE rbxassetid://98067033205332
+[51] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 1954.0,-58.0 | SIZE 672.0,42.0 | Z 1 | IMAGE rbxassetid://98067033205332
+[52] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 80.1,-56.2 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[53] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 479.3,-55.2 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[54] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 101.6,-43.0 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[55] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 455.4,-42.2 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[56] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 830.5,-40.6 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[57] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS -250.0,-34.0 | SIZE 264.0,132.0 | Z 1 | IMAGE rbxassetid://86309611888067
+[58] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 131.0,-34.0 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[59] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 55.6,-33.5 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[60] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 544.7,-32.6 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[61] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 680.8,-30.6 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[62] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 107.8,-29.0 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[63] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 12.6,-27.5 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[64] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 377.0,-19.0 | SIZE 256.0,128.0 | Z 1 | IMAGE rbxassetid://86309611888067
+[65] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 139.9,-17.7 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[66] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 93.0,-16.0 | SIZE 344.0,344.0 | Z 1 | IMAGE rbxassetid://93450620908443
+[67] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 437.0,-16.0 | SIZE 344.0,344.0 | Z 1 | IMAGE rbxassetid://93450620908443
+[68] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 677.5,-12.3 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[69] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 284.0,-12.1 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[70] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 489.0,-11.0 | SIZE 238.0,119.0 | Z 1 | IMAGE rbxassetid://86309611888067
+[71] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 214.0,-8.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[72] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 210.0,-2.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[73] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 387.2,0.1 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[74] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 175.7,2.5 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[75] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 445.7,3.6 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[76] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 62.3,4.6 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[77] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 871.4,5.9 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[78] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 570.3,7.0 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[79] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 625.5,7.4 | SIZE 113.0,113.0 | Z 1 | IMAGE rbxassetid://87151234682068
+[80] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.HOikdOh6E.ImageLabel | POS -288.0,9.0 | SIZE 708.0,353.0 | Z 1 | IMAGE rbxassetid://75036303072350
+[81] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.HOikdOh6E.ImageLabel | POS 420.0,9.0 | SIZE 708.0,353.0 | Z 1 | IMAGE rbxassetid://75036303072350
+[82] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.HOikdOh6E.ImageLabel | POS 1128.0,9.0 | SIZE 708.0,353.0 | Z 1 | IMAGE rbxassetid://75036303072350
+[83] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 182.2,11.7 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[84] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 262.0,14.8 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[85] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 135.1,38.4 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[86] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 697.5,40.6 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[87] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 425.4,42.0 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[88] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 571.3,42.4 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[89] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 500.0,44.3 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[90] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.SBsyzhYwpdg.BitmapText.ImageLabel | POS 408.5,45.0 | SIZE 18.0,28.0 | Z 1018 | IMAGE rbxassetid://97614204392448
+[91] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.SBsyzhYwpdg.BitmapText.ImageLabel | POS 422.5,45.0 | SIZE 26.0,28.0 | Z 1018 | IMAGE rbxassetid://97614204392448
+[92] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.SBsyzhYwpdg.BitmapText.ImageLabel | POS 444.5,45.0 | SIZE 11.0,28.0 | Z 1018 | IMAGE rbxassetid://97614204392448
+[93] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.SBsyzhYwpdg.BitmapText.ImageLabel | POS 451.5,45.0 | SIZE 18.0,28.0 | Z 1018 | IMAGE rbxassetid://97614204392448
+[94] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS -187.0,46.0 | SIZE 145.0,72.0 | Z 1 | IMAGE rbxassetid://86309611888067
+[95] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 104.4,52.5 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[96] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 812.4,52.7 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[97] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 399.6,55.6 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[98] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 21.5,55.8 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[99] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 214.0,56.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[100] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.Sa5d1Jm5E | POS 376.0,56.0 | SIZE 64.0,64.0 | Z 914 | IMAGE rbxassetid://109576363638498
+[101] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.YK3t5fUiW8 | POS 392.0,56.0 | SIZE 64.0,64.0 | Z 906 | IMAGE rbxassetid://109576363638498
+[102] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.meFqMF11M | POS 420.0,56.0 | SIZE 64.0,64.0 | Z 906 | IMAGE rbxassetid://109576363638498
+[103] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.boh9aC04wcu | POS 436.0,56.0 | SIZE 64.0,64.0 | Z 914 | IMAGE rbxassetid://109576363638498
+[104] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 470.0,56.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[105] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 869.0,56.0 | SIZE 204.0,102.0 | Z 1 | IMAGE rbxassetid://86309611888067
+[106] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 210.0,62.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[107] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.CgBSXxDuei.Q0rdEMLSD6 | POS 372.0,62.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://109576363638498
+[108] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.kJLXDgy3Wqv.s0FpsoPCmTw | POS 388.0,62.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://109576363638498
+[109] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.CgBSXxDuei.arQCAq8RZF | POS 416.0,62.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://109576363638498
+[110] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.kJLXDgy3Wqv.trWAWQNfZ3 | POS 432.0,62.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://109576363638498
+[111] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 466.0,62.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[112] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 366.8,62.9 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[113] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 688.5,63.8 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[114] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.YINCBBFpwAGz | POS 372.0,64.0 | SIZE 128.0,128.0 | Z 904 | IMAGE rbxassetid://121340216240283
+[115] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.pqZOxp3vKUB5 | POS 376.0,64.0 | SIZE 128.0,128.0 | Z 904 | IMAGE rbxassetid://121340216240283
+[116] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 588.6,64.7 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[117] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 880.9,67.4 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[118] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 372.3,69.7 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[119] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.CgBSXxDuei.Q9l98KzIx2M | POS 368.0,70.0 | SIZE 128.0,128.0 | Z 3 | IMAGE rbxassetid://121340216240283
+[120] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.kJLXDgy3Wqv.hWP0IfPkB | POS 372.0,70.0 | SIZE 128.0,128.0 | Z 3 | IMAGE rbxassetid://121340216240283
+[121] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 527.0,72.0 | SIZE 265.0,132.0 | Z 1 | IMAGE rbxassetid://86309611888067
+[122] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 587.4,75.3 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[123] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 529.4,76.6 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[124] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 86.7,80.6 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[125] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 195.5,81.1 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[126] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 246.8,82.1 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[127] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 789.2,82.4 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[128] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS -243.0,83.0 | SIZE 215.0,107.0 | Z 1 | IMAGE rbxassetid://86309611888067
+[129] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 894.0,84.0 | SIZE 195.0,97.0 | Z 1 | IMAGE rbxassetid://86309611888067
+[130] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 705.5,84.7 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[131] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 776.9,84.7 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[132] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.LvEQpJWZ4 | POS 345.5,86.0 | SIZE 32.0,32.0 | Z 1016 | IMAGE rbxassetid://104413548348766
+[133] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.ImageLabel | POS 383.5,86.0 | SIZE 0.0,0.0 | Z 1017 | IMAGE rbxassetid://108666713754077
+[134] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.Icon.Base | POS 383.5,86.0 | SIZE 0.0,0.0 | Z 1016 | IMAGE 
+[135] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.ImageLabel | POS 383.5,86.0 | SIZE 0.0,0.0 | Z 1017 | IMAGE rbxassetid://108666713754077
+[136] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.ImageLabel | POS 383.5,86.0 | SIZE 0.0,0.0 | Z 1017 | IMAGE rbxassetid://108666713754077
+[137] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.ImageLabel | POS 383.5,86.0 | SIZE 0.0,0.0 | Z 1017 | IMAGE rbxassetid://108666713754077
+[138] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.ImageLabel | POS 383.5,86.0 | SIZE 0.0,0.0 | Z 1016 | IMAGE rbxassetid://108666713754077
+[139] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.Icon.Over | POS 383.5,86.0 | SIZE 0.0,0.0 | Z 1016 | IMAGE 
+[140] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.ImageLabel | POS 383.5,86.0 | SIZE 0.0,0.0 | Z 1016 | IMAGE rbxassetid://108666713754077
+[141] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.ImageLabel | POS 383.5,86.0 | SIZE 0.0,0.0 | Z 1015 | IMAGE rbxassetid://108666713754077
+[142] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.Icon.Over | POS 383.5,86.0 | SIZE 0.0,0.0 | Z 1016 | IMAGE 
+[143] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.ImageLabel | POS 383.5,86.0 | SIZE 0.0,0.0 | Z 1017 | IMAGE rbxassetid://108666713754077
+[144] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.Icon.Base | POS 383.5,86.0 | SIZE 0.0,0.0 | Z 1016 | IMAGE 
+[145] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.ImageLabel | POS 383.5,86.0 | SIZE 0.0,0.0 | Z 1015 | IMAGE rbxassetid://108666713754077
+[146] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.ImageLabel | POS 383.5,86.0 | SIZE 0.0,0.0 | Z 1017 | IMAGE rbxassetid://108666713754077
+[147] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.Icon.Base | POS 383.5,86.0 | SIZE 0.0,0.0 | Z 1016 | IMAGE 
+[148] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.Icon.Over | POS 383.5,86.0 | SIZE 0.0,0.0 | Z 1016 | IMAGE 
+[149] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 128.4,87.2 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[150] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.XCc85VX6S.Base | POS 496.5,88.0 | SIZE 28.0,28.0 | Z 1016 | IMAGE rbxassetid://82799209779866
+[151] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.XCc85VX6S.Over | POS 496.5,88.0 | SIZE 28.0,28.0 | Z 1016 | IMAGE 
+[152] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.nOi6GSnBf1G.qw1hZMk7EDS | POS 302.0,89.0 | SIZE 128.0,128.0 | Z 901 | IMAGE rbxassetid://78011208097073
+[153] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.nOi6GSnBf1G | POS 302.0,89.0 | SIZE 128.0,128.0 | Z 901 | IMAGE rbxassetid://78011208097073
+[154] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.cHMtL3PSIL | POS 302.0,89.0 | SIZE 128.0,128.0 | Z 901 | IMAGE rbxassetid://78011208097073
+[155] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.cHMtL3PSIL.XODA257g22i8 | POS 302.0,89.0 | SIZE 128.0,128.0 | Z 901 | IMAGE rbxassetid://78011208097073
+[156] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.gwOvILVukrJ | POS 446.0,89.0 | SIZE 128.0,128.0 | Z 901 | IMAGE rbxassetid://78011208097073
+[157] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.fMWPUzGyz.q6QaZaak6g | POS 446.0,89.0 | SIZE 128.0,128.0 | Z 901 | IMAGE rbxassetid://78011208097073
+[158] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.fMWPUzGyz | POS 446.0,89.0 | SIZE 128.0,128.0 | Z 901 | IMAGE rbxassetid://78011208097073
+[159] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.gwOvILVukrJ.vxc61E9VjfY | POS 446.0,89.0 | SIZE 128.0,128.0 | Z 901 | IMAGE rbxassetid://78011208097073
+[160] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 836.9,89.9 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[161] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.xg5rjBXhA | POS 374.0,90.0 | SIZE 64.0,64.0 | Z 916 | IMAGE 
+[162] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.uTJTftxi3dB | POS 374.0,90.0 | SIZE 64.0,64.0 | Z 901 | IMAGE 
+[163] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.fQRCrBDy8p | POS 374.0,90.0 | SIZE 64.0,64.0 | Z 901 | IMAGE 
+[164] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.qEDWGO3KUrGX | POS 374.0,90.0 | SIZE 64.0,64.0 | Z 913 | IMAGE 
+[165] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.fOozsuLqkB | POS 374.0,90.0 | SIZE 64.0,64.0 | Z 911 | IMAGE 
+[166] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.GiKY9dHOym | POS 374.0,90.0 | SIZE 64.0,64.0 | Z 901 | IMAGE 
+[167] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.gBzFavnaASr | POS 374.0,90.0 | SIZE 64.0,64.0 | Z 912 | IMAGE 
+[168] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.KI7nGSWB9pQ | POS 374.0,90.0 | SIZE 64.0,64.0 | Z 901 | IMAGE 
+[169] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.K6RRuvrrey4D | POS 374.0,90.0 | SIZE 64.0,64.0 | Z 913 | IMAGE 
+[170] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.dwblxhUNigqm | POS 374.0,90.0 | SIZE 64.0,64.0 | Z 918 | IMAGE 
+[171] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.uohj0gszBho | POS 374.0,90.0 | SIZE 64.0,64.0 | Z 917 | IMAGE 
+[172] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.sO5u3rtyXfvP | POS 374.0,90.0 | SIZE 64.0,64.0 | Z 912 | IMAGE 
+[173] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.O2KcR68H1g | POS 374.0,90.0 | SIZE 64.0,64.0 | Z 916 | IMAGE 
+[174] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.YOykDCOtqCI | POS 374.0,90.0 | SIZE 64.0,64.0 | Z 918 | IMAGE 
+[175] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.XGHgUMXOvs | POS 374.0,90.0 | SIZE 64.0,64.0 | Z 917 | IMAGE 
+[176] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.Y4Rx5hKuXxn | POS 374.0,90.0 | SIZE 64.0,64.0 | Z 911 | IMAGE 
+[177] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.BitmapText.ImageLabel | POS 426.5,92.0 | SIZE 15.0,19.0 | Z 1016 | IMAGE rbxassetid://97614204392448
+[178] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.BitmapText.ImageLabel | POS 475.5,92.0 | SIZE 8.0,19.0 | Z 1016 | IMAGE rbxassetid://97614204392448
+[179] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.BitmapText.ImageLabel | POS 480.5,92.0 | SIZE 14.0,19.0 | Z 1016 | IMAGE rbxassetid://97614204392448
+[180] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 597.1,92.4 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+IMAGE LIST TRUNCATED
+
+========== CANDIDATE 2 ==========
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1
+CLASS: Frame
+ABS POS: -41.0, -58.0 | SIZE: 957.7, 420.4
+DESCENDANT IMAGE COUNT: 356
+--- DIRECT CHILDREN ---
+[1] UIScale | UIScale | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.UIScale
+CLASS: UIScale
+[2] XahrScNwYb | Frame | Images: 148
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb
+CLASS: Frame
+ABS POS: -3306.0, -2184.0 | SIZE: 0.0, 0.0
+[3] YzuEvWqu4j | Frame | Images: 82
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j
+CLASS: Frame
+ABS POS: 118.0, -134.0 | SIZE: 640.0, 640.0
+[4] CMktaKdTRpkG | CanvasGroup | Images: 82
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG
+CLASS: CanvasGroup
+ABS POS: 114.0, -128.0 | SIZE: 640.0, 640.0
+[5] F7UucyGLmyd6 | Frame | Images: 1
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.F7UucyGLmyd6
+CLASS: Frame
+ABS POS: -73.0, -90.0 | SIZE: 64.0, 64.0
+[6] hrZ0SwOdUS | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.hrZ0SwOdUS
+CLASS: ImageLabel
+ABS POS: -73.0, -90.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://137922727001498
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 1015
+[7] pLm8j0SigAYR | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.pLm8j0SigAYR
+CLASS: ImageLabel
+ABS POS: -73.0, -90.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://137922727001498
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 1016
+[8] NQbF38di0942 | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.NQbF38di0942
+CLASS: ImageLabel
+ABS POS: -73.0, -90.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://137922727001498
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 1015
+[9] NQbF38di0942 | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.NQbF38di0942
+CLASS: ImageLabel
+ABS POS: -73.0, -90.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://137922727001498
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 1015
+[10] NQbF38di0942 | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.NQbF38di0942
+CLASS: ImageLabel
+ABS POS: -73.0, -90.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://137922727001498
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 1015
+[11] KfrMN7Ih2egy | Frame | Images: 2
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.KfrMN7Ih2egy
+CLASS: Frame
+ABS POS: -73.0, -90.0 | SIZE: 64.0, 64.0
+[12] DVV7jpCWcNf8 | Frame | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.DVV7jpCWcNf8
+CLASS: Frame
+ABS POS: -41.0, -58.0 | SIZE: 957.7, 420.4
+[13] V6kX6E99m | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.V6kX6E99m
+CLASS: ImageLabel
+ABS POS: -73.0, -122.0 | SIZE: 64.0, 64.0
+IMAGE: 
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 0, 0
+ZINDEX: 920
+[14] fLkl5jUqZn | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.fLkl5jUqZn
+CLASS: ImageLabel
+ABS POS: -73.0, -122.0 | SIZE: 64.0, 64.0
+IMAGE: 
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 0, 0
+ZINDEX: 3
+[15] b6kb6M8CYaKn | Frame | Images: 29
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn
+CLASS: Frame
+ABS POS: 383.5, 86.0 | SIZE: 109.0, 32.0
+[16] SBsyzhYwpdg | Frame | Images: 4
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.SBsyzhYwpdg
+CLASS: Frame
+ABS POS: 399.5, 38.0 | SIZE: 77.0, 38.0
+[17] AEEr8tdybWY | Frame | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.AEEr8tdybWY
+CLASS: Frame
+ABS POS: -41.0, -58.0 | SIZE: 0.0, 0.0
+[18] jyYurVY5tcs | Frame | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.jyYurVY5tcs
+CLASS: Frame
+ABS POS: -41.0, -58.0 | SIZE: 0.0, 0.0
+[19] FYe474JRwJ | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.FYe474JRwJ
+CLASS: ImageLabel
+ABS POS: -73.0, -90.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://92982263776703
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 0, 0
+ZINDEX: 1018
+[20] XaO9zmjU3b | Frame | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XaO9zmjU3b
+CLASS: Frame
+ABS POS: -41.0, -58.0 | SIZE: 0.0, 0.0
+--- IMAGE OBJECTS ---
+[1] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.FishShadow.Over | POS -3338.0,-2216.0 | SIZE 64.0,64.0 | Z 986 | IMAGE 
+[2] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.FishShadow.Base | POS -3338.0,-2216.0 | SIZE 64.0,64.0 | Z 986 | IMAGE rbxassetid://78831763316533
+[3] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.FishBait.Base | POS -3323.5,-2201.5 | SIZE 35.0,35.0 | Z 983 | IMAGE 
+[4] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.FishBait.Over | POS -3323.5,-2201.5 | SIZE 35.0,35.0 | Z 983 | IMAGE 
+[5] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.lBDUPEsXlnVM.YisjtszUTb4 | POS -3306.0,-2184.0 | SIZE 712.0,600.0 | Z 51 | IMAGE 
+[6] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.e4Nt4biUZS | POS -3306.0,-2184.0 | SIZE 36.0,36.0 | Z 5 | IMAGE 
+[7] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.NdvA7Cs99t | POS -3306.0,-2184.0 | SIZE 0.0,0.0 | Z 50 | IMAGE rbxassetid://78020261996809
+[8] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.cQul4RORqR | POS -3306.0,-2184.0 | SIZE 36.0,36.0 | Z 5 | IMAGE 
+[9] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.lBDUPEsXlnVM | POS -3306.0,-2184.0 | SIZE 712.0,600.0 | Z 50 | IMAGE 
+[10] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.Icon.Base | POS -3306.0,-2184.0 | SIZE 64.0,64.0 | Z 6 | IMAGE rbxassetid://82799209779866
+[11] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.tmPae1Bjkdqn | POS -3306.0,-2184.0 | SIZE 36.0,36.0 | Z 5 | IMAGE 
+[12] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.Icon.Over | POS -3306.0,-2184.0 | SIZE 64.0,64.0 | Z 6 | IMAGE 
+[13] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.lBDUPEsXlnVM.X3T1oIsFCSn | POS -3306.0,-2184.0 | SIZE 712.0,600.0 | Z 52 | IMAGE 
+[14] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.rdFXPmoynR | POS -3306.0,-2184.0 | SIZE 64.0,64.0 | Z 5 | IMAGE 
+[15] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.UnAzXX2GWZd | POS -3306.0,-2184.0 | SIZE 64.0,64.0 | Z 5 | IMAGE 
+[16] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.lBDUPEsXlnVM.sozGD1Yi0z0 | POS -3306.0,-2184.0 | SIZE 712.0,600.0 | Z 53 | IMAGE 
+[17] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.ZR6uDJkbua.rvAqwjIKSqO4 | POS 70.0,-192.0 | SIZE 64.0,64.0 | Z 914 | IMAGE 
+[18] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.kyDb4LzPOVZ.y48t2pJW2o | POS 102.0,-192.0 | SIZE 64.0,64.0 | Z 914 | IMAGE 
+[19] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.kJLXDgy3Wqv.FjMu8mpPOp.RLfMr6TRf0Sw | POS 66.0,-186.0 | SIZE 64.0,64.0 | Z 3 | IMAGE 
+[20] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.CgBSXxDuei.mj5vhgxym.Gd8OamerYM | POS 98.0,-186.0 | SIZE 64.0,64.0 | Z 3 | IMAGE 
+[21] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.ZR6uDJkbua.XUnLiZsEQOSd | POS 102.0,-160.0 | SIZE 0.0,0.0 | Z 914 | IMAGE rbxassetid://105040257310758
+[22] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.ZR6uDJkbua.Cil2BtCrKz | POS 102.0,-160.0 | SIZE 0.0,0.0 | Z 914 | IMAGE rbxassetid://105040257310758
+[23] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.kyDb4LzPOVZ.sLgMcZCWW3P | POS 134.0,-160.0 | SIZE 0.0,0.0 | Z 914 | IMAGE rbxassetid://105040257310758
+[24] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.kyDb4LzPOVZ.yJZGA4vgtGl | POS 134.0,-160.0 | SIZE 0.0,0.0 | Z 914 | IMAGE rbxassetid://105040257310758
+[25] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.kJLXDgy3Wqv.FjMu8mpPOp.Qr8rs1HYn | POS 98.0,-154.0 | SIZE 0.0,0.0 | Z 3 | IMAGE rbxassetid://105040257310758
+[26] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.kJLXDgy3Wqv.FjMu8mpPOp.dlECPSbcj | POS 98.0,-154.0 | SIZE 0.0,0.0 | Z 3 | IMAGE rbxassetid://105040257310758
+[27] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.CgBSXxDuei.mj5vhgxym.qZUSN2SiZnj | POS 130.0,-154.0 | SIZE 0.0,0.0 | Z 3 | IMAGE rbxassetid://105040257310758
+[28] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.CgBSXxDuei.mj5vhgxym.PycXHd5O3 | POS 130.0,-154.0 | SIZE 0.0,0.0 | Z 3 | IMAGE rbxassetid://105040257310758
+[29] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.V6kX6E99m | POS -73.0,-122.0 | SIZE 64.0,64.0 | Z 920 | IMAGE 
+[30] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.fLkl5jUqZn | POS -73.0,-122.0 | SIZE 64.0,64.0 | Z 3 | IMAGE 
+[31] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.NQbF38di0942 | POS -73.0,-90.0 | SIZE 64.0,64.0 | Z 1015 | IMAGE rbxassetid://137922727001498
+[32] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.NQbF38di0942 | POS -73.0,-90.0 | SIZE 64.0,64.0 | Z 1015 | IMAGE rbxassetid://137922727001498
+[33] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.hrZ0SwOdUS | POS -73.0,-90.0 | SIZE 64.0,64.0 | Z 1015 | IMAGE rbxassetid://137922727001498
+[34] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.NQbF38di0942 | POS -73.0,-90.0 | SIZE 64.0,64.0 | Z 1015 | IMAGE rbxassetid://137922727001498
+[35] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.F7UucyGLmyd6.n4KDvwESp | POS -73.0,-90.0 | SIZE 64.0,64.0 | Z 1015 | IMAGE rbxassetid://137922727001498
+[36] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.pLm8j0SigAYR | POS -73.0,-90.0 | SIZE 64.0,64.0 | Z 1016 | IMAGE rbxassetid://137922727001498
+[37] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.FYe474JRwJ | POS -73.0,-90.0 | SIZE 64.0,64.0 | Z 1018 | IMAGE rbxassetid://92982263776703
+[38] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.KfrMN7Ih2egy.V390oWRxnz | POS -41.0,-58.0 | SIZE 0.0,0.0 | Z 1014 | IMAGE rbxassetid://106741440074981
+[39] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.KfrMN7Ih2egy.DKhjPTIXKtg | POS -41.0,-58.0 | SIZE 0.0,0.0 | Z 1016 | IMAGE 
+[40] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 214.0,-8.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[41] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 210.0,-2.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[42] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.SBsyzhYwpdg.BitmapText.ImageLabel | POS 408.5,45.0 | SIZE 18.0,28.0 | Z 1018 | IMAGE rbxassetid://97614204392448
+[43] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.SBsyzhYwpdg.BitmapText.ImageLabel | POS 422.5,45.0 | SIZE 26.0,28.0 | Z 1018 | IMAGE rbxassetid://97614204392448
+[44] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.SBsyzhYwpdg.BitmapText.ImageLabel | POS 444.5,45.0 | SIZE 11.0,28.0 | Z 1018 | IMAGE rbxassetid://97614204392448
+[45] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.SBsyzhYwpdg.BitmapText.ImageLabel | POS 451.5,45.0 | SIZE 18.0,28.0 | Z 1018 | IMAGE rbxassetid://97614204392448
+[46] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 214.0,56.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[47] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.Sa5d1Jm5E | POS 376.0,56.0 | SIZE 64.0,64.0 | Z 914 | IMAGE rbxassetid://109576363638498
+[48] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.YK3t5fUiW8 | POS 392.0,56.0 | SIZE 64.0,64.0 | Z 906 | IMAGE rbxassetid://109576363638498
+[49] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.meFqMF11M | POS 420.0,56.0 | SIZE 64.0,64.0 | Z 906 | IMAGE rbxassetid://109576363638498
+[50] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.boh9aC04wcu | POS 436.0,56.0 | SIZE 64.0,64.0 | Z 914 | IMAGE rbxassetid://109576363638498
+[51] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 470.0,56.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[52] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 210.0,62.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[53] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.CgBSXxDuei.Q0rdEMLSD6 | POS 372.0,62.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://109576363638498
+[54] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.kJLXDgy3Wqv.s0FpsoPCmTw | POS 388.0,62.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://109576363638498
+[55] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.CgBSXxDuei.arQCAq8RZF | POS 416.0,62.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://109576363638498
+[56] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.kJLXDgy3Wqv.trWAWQNfZ3 | POS 432.0,62.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://109576363638498
+[57] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 466.0,62.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[58] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.YINCBBFpwAGz | POS 372.0,64.0 | SIZE 128.0,128.0 | Z 904 | IMAGE rbxassetid://121340216240283
+[59] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.pqZOxp3vKUB5 | POS 376.0,64.0 | SIZE 128.0,128.0 | Z 904 | IMAGE rbxassetid://121340216240283
+[60] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.CgBSXxDuei.Q9l98KzIx2M | POS 368.0,70.0 | SIZE 128.0,128.0 | Z 3 | IMAGE rbxassetid://121340216240283
+[61] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.kJLXDgy3Wqv.hWP0IfPkB | POS 372.0,70.0 | SIZE 128.0,128.0 | Z 3 | IMAGE rbxassetid://121340216240283
+[62] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.LvEQpJWZ4 | POS 345.5,86.0 | SIZE 32.0,32.0 | Z 1016 | IMAGE rbxassetid://104413548348766
+[63] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.Icon.Base | POS 383.5,86.0 | SIZE 0.0,0.0 | Z 1016 | IMAGE 
+[64] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.ImageLabel | POS 383.5,86.0 | SIZE 0.0,0.0 | Z 1016 | IMAGE rbxassetid://108666713754077
+[65] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.ImageLabel | POS 383.5,86.0 | SIZE 0.0,0.0 | Z 1015 | IMAGE rbxassetid://108666713754077
+[66] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.ImageLabel | POS 383.5,86.0 | SIZE 0.0,0.0 | Z 1017 | IMAGE rbxassetid://108666713754077
+[67] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.Icon.Over | POS 383.5,86.0 | SIZE 0.0,0.0 | Z 1016 | IMAGE 
+[68] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.ImageLabel | POS 383.5,86.0 | SIZE 0.0,0.0 | Z 1017 | IMAGE rbxassetid://108666713754077
+[69] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.ImageLabel | POS 383.5,86.0 | SIZE 0.0,0.0 | Z 1017 | IMAGE rbxassetid://108666713754077
+[70] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.ImageLabel | POS 383.5,86.0 | SIZE 0.0,0.0 | Z 1017 | IMAGE rbxassetid://108666713754077
+[71] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.ImageLabel | POS 383.5,86.0 | SIZE 0.0,0.0 | Z 1017 | IMAGE rbxassetid://108666713754077
+[72] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.Icon.Base | POS 383.5,86.0 | SIZE 0.0,0.0 | Z 1016 | IMAGE 
+[73] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.Icon.Over | POS 383.5,86.0 | SIZE 0.0,0.0 | Z 1016 | IMAGE 
+[74] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.ImageLabel | POS 383.5,86.0 | SIZE 0.0,0.0 | Z 1017 | IMAGE rbxassetid://108666713754077
+[75] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.Icon.Over | POS 383.5,86.0 | SIZE 0.0,0.0 | Z 1016 | IMAGE 
+[76] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.Icon.Base | POS 383.5,86.0 | SIZE 0.0,0.0 | Z 1016 | IMAGE 
+[77] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.ImageLabel | POS 383.5,86.0 | SIZE 0.0,0.0 | Z 1016 | IMAGE rbxassetid://108666713754077
+[78] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.ImageLabel | POS 383.5,86.0 | SIZE 0.0,0.0 | Z 1015 | IMAGE rbxassetid://108666713754077
+[79] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.XCc85VX6S.Base | POS 496.5,88.0 | SIZE 28.0,28.0 | Z 1016 | IMAGE rbxassetid://82799209779866
+[80] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.XCc85VX6S.Over | POS 496.5,88.0 | SIZE 28.0,28.0 | Z 1016 | IMAGE 
+[81] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.cHMtL3PSIL.XODA257g22i8 | POS 302.0,89.0 | SIZE 128.0,128.0 | Z 901 | IMAGE rbxassetid://78011208097073
+[82] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.cHMtL3PSIL | POS 302.0,89.0 | SIZE 128.0,128.0 | Z 901 | IMAGE rbxassetid://78011208097073
+[83] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.nOi6GSnBf1G | POS 302.0,89.0 | SIZE 128.0,128.0 | Z 901 | IMAGE rbxassetid://78011208097073
+[84] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.nOi6GSnBf1G.qw1hZMk7EDS | POS 302.0,89.0 | SIZE 128.0,128.0 | Z 901 | IMAGE rbxassetid://78011208097073
+[85] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.fMWPUzGyz.q6QaZaak6g | POS 446.0,89.0 | SIZE 128.0,128.0 | Z 901 | IMAGE rbxassetid://78011208097073
+[86] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.gwOvILVukrJ | POS 446.0,89.0 | SIZE 128.0,128.0 | Z 901 | IMAGE rbxassetid://78011208097073
+[87] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.fMWPUzGyz | POS 446.0,89.0 | SIZE 128.0,128.0 | Z 901 | IMAGE rbxassetid://78011208097073
+[88] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.gwOvILVukrJ.vxc61E9VjfY | POS 446.0,89.0 | SIZE 128.0,128.0 | Z 901 | IMAGE rbxassetid://78011208097073
+[89] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.uohj0gszBho | POS 374.0,90.0 | SIZE 64.0,64.0 | Z 917 | IMAGE 
+[90] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.xg5rjBXhA | POS 374.0,90.0 | SIZE 64.0,64.0 | Z 916 | IMAGE 
+[91] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.YOykDCOtqCI | POS 374.0,90.0 | SIZE 64.0,64.0 | Z 918 | IMAGE 
+[92] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.qEDWGO3KUrGX | POS 374.0,90.0 | SIZE 64.0,64.0 | Z 913 | IMAGE 
+[93] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.GiKY9dHOym | POS 374.0,90.0 | SIZE 64.0,64.0 | Z 901 | IMAGE 
+[94] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.fOozsuLqkB | POS 374.0,90.0 | SIZE 64.0,64.0 | Z 911 | IMAGE 
+[95] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.KI7nGSWB9pQ | POS 374.0,90.0 | SIZE 64.0,64.0 | Z 901 | IMAGE 
+[96] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.dwblxhUNigqm | POS 374.0,90.0 | SIZE 64.0,64.0 | Z 918 | IMAGE 
+[97] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.gBzFavnaASr | POS 374.0,90.0 | SIZE 64.0,64.0 | Z 912 | IMAGE 
+[98] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.O2KcR68H1g | POS 374.0,90.0 | SIZE 64.0,64.0 | Z 916 | IMAGE 
+[99] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.Y4Rx5hKuXxn | POS 374.0,90.0 | SIZE 64.0,64.0 | Z 911 | IMAGE 
+[100] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.fQRCrBDy8p | POS 374.0,90.0 | SIZE 64.0,64.0 | Z 901 | IMAGE 
+[101] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.uTJTftxi3dB | POS 374.0,90.0 | SIZE 64.0,64.0 | Z 901 | IMAGE 
+[102] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.XGHgUMXOvs | POS 374.0,90.0 | SIZE 64.0,64.0 | Z 917 | IMAGE 
+[103] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.sO5u3rtyXfvP | POS 374.0,90.0 | SIZE 64.0,64.0 | Z 912 | IMAGE 
+[104] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.K6RRuvrrey4D | POS 374.0,90.0 | SIZE 64.0,64.0 | Z 913 | IMAGE 
+[105] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.BitmapText.ImageLabel | POS 426.5,92.0 | SIZE 15.0,19.0 | Z 1016 | IMAGE rbxassetid://97614204392448
+[106] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.BitmapText.ImageLabel | POS 475.5,92.0 | SIZE 8.0,19.0 | Z 1016 | IMAGE rbxassetid://97614204392448
+[107] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.BitmapText.ImageLabel | POS 480.5,92.0 | SIZE 14.0,19.0 | Z 1016 | IMAGE rbxassetid://97614204392448
+[108] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.kJLXDgy3Wqv.FP6Ht6YkQ8ZB.PtnUGdZhl8k | POS 298.0,95.0 | SIZE 128.0,128.0 | Z 3 | IMAGE rbxassetid://78011208097073
+[109] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.kJLXDgy3Wqv.FP6Ht6YkQ8ZB | POS 298.0,95.0 | SIZE 128.0,128.0 | Z 3 | IMAGE rbxassetid://78011208097073
+[110] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.CgBSXxDuei.tJKvD4jsr.yPaDEKGYoQ6Y | POS 298.0,95.0 | SIZE 128.0,128.0 | Z 3 | IMAGE rbxassetid://78011208097073
+[111] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.CgBSXxDuei.tJKvD4jsr | POS 298.0,95.0 | SIZE 128.0,128.0 | Z 3 | IMAGE rbxassetid://78011208097073
+[112] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.kJLXDgy3Wqv.OYwsNgot0.Gur5ZNEEkA | POS 442.0,95.0 | SIZE 128.0,128.0 | Z 3 | IMAGE rbxassetid://78011208097073
+[113] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.CgBSXxDuei.ZVd8t15TZK6c | POS 442.0,95.0 | SIZE 128.0,128.0 | Z 3 | IMAGE rbxassetid://78011208097073
+[114] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.kJLXDgy3Wqv.OYwsNgot0 | POS 442.0,95.0 | SIZE 128.0,128.0 | Z 3 | IMAGE rbxassetid://78011208097073
+[115] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.CgBSXxDuei.ZVd8t15TZK6c.HksrvE9EJD | POS 442.0,95.0 | SIZE 128.0,128.0 | Z 3 | IMAGE rbxassetid://78011208097073
+[116] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.kJLXDgy3Wqv.jZS0qrflc | POS 370.0,96.0 | SIZE 64.0,64.0 | Z 3 | IMAGE 
+[117] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.kJLXDgy3Wqv.WGQHaVKLq | POS 370.0,96.0 | SIZE 64.0,64.0 | Z 3 | IMAGE 
+[118] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.kJLXDgy3Wqv.oiCQMYI8P | POS 370.0,96.0 | SIZE 64.0,64.0 | Z 3 | IMAGE 
+[119] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.kJLXDgy3Wqv.toJW0xdhI | POS 370.0,96.0 | SIZE 64.0,64.0 | Z 3 | IMAGE 
+[120] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.kJLXDgy3Wqv.H1r7nH9FSp | POS 370.0,96.0 | SIZE 64.0,64.0 | Z 3 | IMAGE 
+[121] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.kJLXDgy3Wqv.qORYzBfv9uI | POS 370.0,96.0 | SIZE 64.0,64.0 | Z 3 | IMAGE 
+[122] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.CgBSXxDuei.h8XwEvOa8 | POS 370.0,96.0 | SIZE 64.0,64.0 | Z 3 | IMAGE 
+[123] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.CgBSXxDuei.IrzRbVW1f | POS 370.0,96.0 | SIZE 64.0,64.0 | Z 3 | IMAGE 
+[124] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.CgBSXxDuei.RBWnK6c6Q | POS 370.0,96.0 | SIZE 64.0,64.0 | Z 3 | IMAGE 
+[125] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.kJLXDgy3Wqv.VE2gjncNod | POS 370.0,96.0 | SIZE 64.0,64.0 | Z 3 | IMAGE 
+[126] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.CgBSXxDuei.Fz7YPTljbAs | POS 370.0,96.0 | SIZE 64.0,64.0 | Z 3 | IMAGE 
+[127] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.CgBSXxDuei.tdTHJQBQE0E | POS 370.0,96.0 | SIZE 64.0,64.0 | Z 3 | IMAGE 
+[128] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.CgBSXxDuei.vf7NldZyq | POS 370.0,96.0 | SIZE 64.0,64.0 | Z 3 | IMAGE 
+[129] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.kJLXDgy3Wqv.nIigEOjthP | POS 370.0,96.0 | SIZE 64.0,64.0 | Z 3 | IMAGE 
+[130] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.CgBSXxDuei.cbFjvLlYbyE | POS 370.0,96.0 | SIZE 64.0,64.0 | Z 3 | IMAGE 
+[131] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.CgBSXxDuei.WNc7iW0m9oAR | POS 370.0,96.0 | SIZE 64.0,64.0 | Z 3 | IMAGE 
+[132] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.LdwXkIUCGLe.DgOC7vszkeR | POS 374.0,96.0 | SIZE 64.0,64.0 | Z 905 | IMAGE rbxassetid://109576363638498
+[133] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.BitmapText.ImageLabel | POS 381.5,96.0 | SIZE 16.0,19.0 | Z 1016 | IMAGE rbxassetid://97614204392448
+[134] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.XVBibWH6VAHZ.wHjs8bTzk | POS 390.0,96.0 | SIZE 64.0,64.0 | Z 901 | IMAGE rbxassetid://109576363638498
+[135] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.BitmapText.ImageLabel | POS 393.5,96.0 | SIZE 16.0,15.0 | Z 1016 | IMAGE rbxassetid://97614204392448
+[136] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.BitmapText.ImageLabel | POS 406.5,96.0 | SIZE 10.0,15.0 | Z 1016 | IMAGE rbxassetid://97614204392448
+[137] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.BitmapText.ImageLabel | POS 413.5,96.0 | SIZE 15.0,15.0 | Z 1016 | IMAGE rbxassetid://97614204392448
+[138] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.SObXuLkQO.Tu3SyMy6YJqa | POS 422.0,96.0 | SIZE 64.0,64.0 | Z 901 | IMAGE rbxassetid://109576363638498
+[139] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.mIhJjSrs5.HLgYaWzwlLL | POS 438.0,96.0 | SIZE 64.0,64.0 | Z 905 | IMAGE rbxassetid://109576363638498
+[140] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.BitmapText.ImageLabel | POS 438.5,96.0 | SIZE 14.0,16.0 | Z 1016 | IMAGE rbxassetid://97614204392448
+[141] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.BitmapText.ImageLabel | POS 449.5,96.0 | SIZE 16.0,15.0 | Z 1016 | IMAGE rbxassetid://97614204392448
+[142] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.b6kb6M8CYaKn.BitmapText.ImageLabel | POS 462.5,96.0 | SIZE 16.0,15.0 | Z 1016 | IMAGE rbxassetid://97614204392448
+[143] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.CgBSXxDuei.NgzZZSKmfe.xJETE3tdk4 | POS 370.0,102.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://109576363638498
+[144] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.kJLXDgy3Wqv.MuyXbpvTs.kFUTMn83JgQR | POS 386.0,102.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://109576363638498
+[145] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.CgBSXxDuei.hmk2wWmaBL.jBIqy3LxRix | POS 418.0,102.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://109576363638498
+[146] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.kJLXDgy3Wqv.DBZlojjBaz2o.pHE73npGLi | POS 434.0,102.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://109576363638498
+[147] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.VMMmBYClii | POS 406.0,120.0 | SIZE 64.0,64.0 | Z 904 | IMAGE rbxassetid://86837858583894
+[148] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.oSG7VAj2f | POS 406.0,120.0 | SIZE 64.0,64.0 | Z 904 | IMAGE rbxassetid://86837858583894
+[149] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.yYZZ7PkDP | POS 406.0,120.0 | SIZE 64.0,64.0 | Z 904 | IMAGE rbxassetid://86837858583894
+[150] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.raUYfFFnF | POS 406.0,120.0 | SIZE 64.0,64.0 | Z 904 | IMAGE rbxassetid://86837858583894
+[151] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 406.0,120.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://82799209779866
+[152] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 470.0,120.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://120565708911892
+[153] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 790.0,120.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[154] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.NXftkOQBLwB | POS 366.0,122.0 | SIZE 64.0,64.0 | Z 902 | IMAGE rbxassetid://109576363638498
+[155] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.F33DiBhuj | POS 398.0,122.0 | SIZE 64.0,64.0 | Z 903 | IMAGE rbxassetid://109576363638498
+[156] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.GuhsYASgZbJ | POS 406.0,122.0 | SIZE 64.0,64.0 | Z 913 | IMAGE rbxassetid://82575649103188
+[157] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.uuBexrkRJ | POS 406.0,122.0 | SIZE 64.0,64.0 | Z 912 | IMAGE rbxassetid://130705532838844
+[158] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.HGiOmDRzFL3 | POS 406.0,122.0 | SIZE 64.0,32.0 | Z 905 | IMAGE rbxassetid://130699474244315
+[159] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.vaHS13FFiJWK | POS 406.0,122.0 | SIZE 64.0,64.0 | Z 904 | IMAGE rbxassetid://116562680333215
+[160] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.JCbsDenC8 | POS 406.0,122.0 | SIZE 64.0,64.0 | Z 912 | IMAGE rbxassetid://130705532838844
+[161] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.M5xmlIpWztDz | POS 406.0,122.0 | SIZE 64.0,64.0 | Z 906 | IMAGE rbxassetid://109774835954309
+[162] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.yoRXiMlB4vaI | POS 406.0,122.0 | SIZE 64.0,64.0 | Z 908 | IMAGE rbxassetid://97886071367370
+[163] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.h8RQzdwQAD | POS 406.0,122.0 | SIZE 64.0,64.0 | Z 907 | IMAGE rbxassetid://109774835954309
+[164] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.iS9ZiNTGC | POS 406.0,122.0 | SIZE 64.0,64.0 | Z 911 | IMAGE rbxassetid://109040248827928
+[165] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.pusdztrluNBD | POS 406.0,122.0 | SIZE 64.0,64.0 | Z 909 | IMAGE rbxassetid://124284988611078
+[166] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.acNEDp9lV4 | POS 406.0,122.0 | SIZE 64.0,64.0 | Z 913 | IMAGE rbxassetid://82575649103188
+[167] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.uMOb1USAFSW | POS 406.0,122.0 | SIZE 64.0,64.0 | Z 930 | IMAGE rbxassetid://97886071367370
+[168] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.lRKEMZB47lI6 | POS 406.0,122.0 | SIZE 64.0,64.0 | Z 906 | IMAGE rbxassetid://109774835954309
+[169] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.udggap3VKHhE | POS 406.0,122.0 | SIZE 64.0,64.0 | Z 909 | IMAGE rbxassetid://124284988611078
+[170] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.l7RCyR7ZWYdk | POS 406.0,122.0 | SIZE 64.0,32.0 | Z 905 | IMAGE rbxassetid://130699474244315
+[171] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.QL8AJOeGDqkZ | POS 406.0,122.0 | SIZE 64.0,64.0 | Z 908 | IMAGE rbxassetid://97886071367370
+[172] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.qIiyJ2zTaV | POS 406.0,122.0 | SIZE 64.0,64.0 | Z 904 | IMAGE rbxassetid://116562680333215
+[173] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.lMUGXywlER | POS 406.0,122.0 | SIZE 64.0,64.0 | Z 911 | IMAGE rbxassetid://109040248827928
+[174] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.cUQBwYjZGJ | POS 406.0,122.0 | SIZE 64.0,64.0 | Z 930 | IMAGE rbxassetid://97886071367370
+[175] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.Wh9Dn8ekUH.zsgydmlDNOj | POS 406.0,122.0 | SIZE 64.0,64.0 | Z 907 | IMAGE rbxassetid://109774835954309
+[176] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.wn5qd8q8uvA | POS 414.0,122.0 | SIZE 64.0,64.0 | Z 903 | IMAGE rbxassetid://109576363638498
+[177] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.YzuEvWqu4j.whetHxXfF7T.hVhP0hY7ys.td0eju3ny6Vq | POS 446.0,122.0 | SIZE 64.0,64.0 | Z 902 | IMAGE rbxassetid://109576363638498
+[178] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.CgBSXxDuei.OUWRdueT0S | POS 402.0,126.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://86837858583894
+[179] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.kJLXDgy3Wqv.Fj2qhSFsesy | POS 402.0,126.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://86837858583894
+[180] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.CMktaKdTRpkG.vHx8T6sGd.kJLXDgy3Wqv.HGWLESC6Ly | POS 402.0,126.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://86837858583894
+IMAGE LIST TRUNCATED
+
+========== CANDIDATE 3 ==========
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb
+CLASS: Frame
+ABS POS: -3306.0, -2184.0 | SIZE: 0.0, 0.0
+DESCENDANT IMAGE COUNT: 148
+--- DIRECT CHILDREN ---
+[1] lqTfI5lnJHHo | Frame | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.lqTfI5lnJHHo
+CLASS: Frame
+ABS POS: -3306.0, -2184.0 | SIZE: 0.0, 0.0
+[2] ZPhf94D3u | Frame | Images: 132
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u
+CLASS: Frame
+ABS POS: -3306.0, -2184.0 | SIZE: 0.0, 0.0
+[3] lBDUPEsXlnVM | ImageLabel | Images: 3
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.lBDUPEsXlnVM
+CLASS: ImageLabel
+ABS POS: -3306.0, -2184.0 | SIZE: 712.0, 600.0
+IMAGE: 
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 356, 300
+ZINDEX: 50
+[4] Icon | Frame | Images: 2
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.Icon
+CLASS: Frame
+ABS POS: -3306.0, -2184.0 | SIZE: 64.0, 64.0
+[5] rdFXPmoynR | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.rdFXPmoynR
+CLASS: ImageLabel
+ABS POS: -3306.0, -2184.0 | SIZE: 64.0, 64.0
+IMAGE: 
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 5
+[6] UnAzXX2GWZd | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.UnAzXX2GWZd
+CLASS: ImageLabel
+ABS POS: -3306.0, -2184.0 | SIZE: 64.0, 64.0
+IMAGE: 
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 5
+[7] tmPae1Bjkdqn | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.tmPae1Bjkdqn
+CLASS: ImageLabel
+ABS POS: -3306.0, -2184.0 | SIZE: 36.0, 36.0
+IMAGE: 
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 5
+[8] cQul4RORqR | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.cQul4RORqR
+CLASS: ImageLabel
+ABS POS: -3306.0, -2184.0 | SIZE: 36.0, 36.0
+IMAGE: 
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 5
+[9] e4Nt4biUZS | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.e4Nt4biUZS
+CLASS: ImageLabel
+ABS POS: -3306.0, -2184.0 | SIZE: 36.0, 36.0
+IMAGE: 
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 5
+[10] NdvA7Cs99t | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.NdvA7Cs99t
+CLASS: ImageLabel
+ABS POS: -3306.0, -2184.0 | SIZE: 0.0, 0.0
+IMAGE: rbxassetid://78020261996809
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 0, 0
+ZINDEX: 50
+[11] SecretProbe | Frame | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.SecretProbe
+CLASS: Frame
+ABS POS: -3306.0, -2184.0 | SIZE: 100.0, 100.0
+[12] FishBait | Frame | Images: 2
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.FishBait
+CLASS: Frame
+ABS POS: -3323.5, -2201.5 | SIZE: 35.0, 35.0
+[13] FishLine | Frame | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.FishLine
+CLASS: Frame
+ABS POS: -3306.0, -2184.0 | SIZE: 0.0, 0.0
+[14] FishLineGlow | Frame | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.FishLineGlow
+CLASS: Frame
+ABS POS: -3306.0, -2184.0 | SIZE: 0.0, 0.0
+[15] FishShadow | Frame | Images: 2
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.FishShadow
+CLASS: Frame
+ABS POS: -3338.0, -2216.0 | SIZE: 64.0, 64.0
+[16] FishRuler | Frame | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.FishRuler
+CLASS: Frame
+ABS POS: -3306.0, -2184.0 | SIZE: 100.0, 100.0
+[17] GGblQgrAUm | Frame | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.GGblQgrAUm
+CLASS: Frame
+ABS POS: -3306.0, -2184.0 | SIZE: 0.0, 0.0
+--- IMAGE OBJECTS ---
+[1] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.FishShadow.Over | POS -3338.0,-2216.0 | SIZE 64.0,64.0 | Z 986 | IMAGE 
+[2] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.FishShadow.Base | POS -3338.0,-2216.0 | SIZE 64.0,64.0 | Z 986 | IMAGE rbxassetid://78831763316533
+[3] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.FishBait.Base | POS -3323.5,-2201.5 | SIZE 35.0,35.0 | Z 983 | IMAGE 
+[4] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.FishBait.Over | POS -3323.5,-2201.5 | SIZE 35.0,35.0 | Z 983 | IMAGE 
+[5] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.lBDUPEsXlnVM.X3T1oIsFCSn | POS -3306.0,-2184.0 | SIZE 712.0,600.0 | Z 52 | IMAGE 
+[6] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.lBDUPEsXlnVM.YisjtszUTb4 | POS -3306.0,-2184.0 | SIZE 712.0,600.0 | Z 51 | IMAGE 
+[7] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.lBDUPEsXlnVM | POS -3306.0,-2184.0 | SIZE 712.0,600.0 | Z 50 | IMAGE 
+[8] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.Icon.Base | POS -3306.0,-2184.0 | SIZE 64.0,64.0 | Z 6 | IMAGE rbxassetid://82799209779866
+[9] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.Icon.Over | POS -3306.0,-2184.0 | SIZE 64.0,64.0 | Z 6 | IMAGE 
+[10] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.lBDUPEsXlnVM.sozGD1Yi0z0 | POS -3306.0,-2184.0 | SIZE 712.0,600.0 | Z 53 | IMAGE 
+[11] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.UnAzXX2GWZd | POS -3306.0,-2184.0 | SIZE 64.0,64.0 | Z 5 | IMAGE 
+[12] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.e4Nt4biUZS | POS -3306.0,-2184.0 | SIZE 36.0,36.0 | Z 5 | IMAGE 
+[13] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.rdFXPmoynR | POS -3306.0,-2184.0 | SIZE 64.0,64.0 | Z 5 | IMAGE 
+[14] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.cQul4RORqR | POS -3306.0,-2184.0 | SIZE 36.0,36.0 | Z 5 | IMAGE 
+[15] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.NdvA7Cs99t | POS -3306.0,-2184.0 | SIZE 0.0,0.0 | Z 50 | IMAGE rbxassetid://78020261996809
+[16] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.tmPae1Bjkdqn | POS -3306.0,-2184.0 | SIZE 36.0,36.0 | Z 5 | IMAGE 
+[17] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 214.0,-8.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[18] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 210.0,-2.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[19] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 214.0,56.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[20] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 470.0,56.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[21] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 210.0,62.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[22] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 466.0,62.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[23] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 406.0,120.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://82799209779866
+[24] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 470.0,120.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://120565708911892
+[25] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 790.0,120.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[26] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 402.0,126.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://82799209779866
+[27] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 466.0,126.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://120565708911892
+[28] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 786.0,126.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[29] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS -42.0,184.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[30] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS -42.0,184.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[31] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 22.0,184.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[32] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 22.0,184.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[33] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 86.0,184.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[34] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 150.0,184.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[35] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 150.0,184.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[36] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 214.0,184.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[37] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 214.0,184.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[38] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 278.0,184.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[39] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 278.0,184.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[40] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 342.0,184.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[41] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 342.0,184.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[42] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 406.0,184.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[43] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 406.0,184.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://82799209779866
+[44] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 470.0,184.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[45] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 470.0,184.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[46] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 534.0,184.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[47] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 534.0,184.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[48] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 598.0,184.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[49] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 598.0,184.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[50] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 662.0,184.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[51] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 662.0,184.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[52] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 726.0,184.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[53] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 726.0,184.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[54] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 790.0,184.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[55] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 790.0,184.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[56] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 854.0,184.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[57] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 854.0,184.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[58] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 918.0,184.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[59] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 918.0,184.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[60] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS -46.0,190.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[61] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 18.0,190.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[62] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 146.0,190.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[63] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 210.0,190.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[64] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 274.0,190.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[65] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 338.0,190.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[66] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 402.0,190.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://82799209779866
+[67] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 466.0,190.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[68] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 530.0,190.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[69] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 594.0,190.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[70] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 658.0,190.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[71] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 722.0,190.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[72] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 786.0,190.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[73] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 850.0,190.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[74] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 914.0,190.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[75] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS -42.0,248.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[76] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 22.0,248.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[77] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 22.0,248.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[78] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 86.0,248.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[79] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 150.0,248.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[80] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 150.0,248.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[81] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 214.0,248.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[82] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 278.0,248.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[83] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 342.0,248.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[84] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 342.0,248.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[85] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 406.0,248.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[86] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 406.0,248.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[87] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 470.0,248.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[88] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 470.0,248.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[89] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 534.0,248.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[90] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 598.0,248.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[91] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 662.0,248.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[92] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 726.0,248.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[93] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 790.0,248.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[94] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 854.0,248.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[95] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 918.0,248.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[96] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 18.0,254.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[97] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 146.0,254.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[98] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 338.0,254.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[99] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 402.0,254.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[100] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 466.0,254.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[101] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS -42.0,312.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[102] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 22.0,312.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[103] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 22.0,312.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[104] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 86.0,312.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[105] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 150.0,312.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[106] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 150.0,312.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[107] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 214.0,312.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[108] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 278.0,312.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[109] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 342.0,312.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[110] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 406.0,312.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[111] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 470.0,312.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[112] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 534.0,312.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[113] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 598.0,312.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[114] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 662.0,312.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[115] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 726.0,312.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[116] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 790.0,312.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[117] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 854.0,312.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[118] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 918.0,312.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[119] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 18.0,318.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[120] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 146.0,318.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[121] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS -42.0,376.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[122] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 22.0,376.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[123] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 22.0,376.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[124] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 86.0,376.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[125] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 86.0,376.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[126] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 150.0,376.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[127] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 150.0,376.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[128] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 214.0,376.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[129] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 278.0,376.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[130] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 342.0,376.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[131] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 406.0,376.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[132] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 470.0,376.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[133] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 534.0,376.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[134] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 598.0,376.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[135] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 662.0,376.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[136] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 726.0,376.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[137] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 726.0,376.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[138] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 790.0,376.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[139] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 790.0,376.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[140] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 854.0,376.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[141] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 854.0,376.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[142] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 918.0,376.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[143] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 18.0,382.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[144] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 82.0,382.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[145] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 146.0,382.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[146] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 722.0,382.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[147] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 786.0,382.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[148] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 850.0,382.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+
+========== CANDIDATE 4 ==========
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u
+CLASS: Frame
+ABS POS: -3306.0, -2184.0 | SIZE: 0.0, 0.0
+DESCENDANT IMAGE COUNT: 132
+--- DIRECT CHILDREN ---
+[1] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 150.0, 312.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 96, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[2] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 146.0, 318.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 96, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 3
+[3] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 150.0, 312.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://82799209779866
+IMAGE RECT OFFSET: 768, 832
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 2
+[4] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 214.0, 312.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[5] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 278.0, 312.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[6] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 342.0, 312.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[7] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 406.0, 312.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[8] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 470.0, 312.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[9] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 534.0, 312.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[10] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 598.0, 312.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[11] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 662.0, 312.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[12] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 726.0, 312.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[13] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 790.0, 312.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[14] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 854.0, 312.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[15] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 918.0, 312.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[16] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: -42.0, 312.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[17] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 22.0, 312.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 128, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[18] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 18.0, 318.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 128, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 3
+[19] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 22.0, 312.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://82799209779866
+IMAGE RECT OFFSET: 768, 832
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 2
+[20] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 86.0, 312.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://82799209779866
+IMAGE RECT OFFSET: 768, 832
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 2
+[21] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 150.0, 376.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 160, 32
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[22] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 146.0, 382.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 160, 32
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 3
+[23] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 150.0, 376.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://82799209779866
+IMAGE RECT OFFSET: 768, 832
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 2
+[24] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 214.0, 376.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[25] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 278.0, 376.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[26] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 342.0, 376.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[27] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 406.0, 376.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[28] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 470.0, 376.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[29] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 534.0, 376.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[30] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 598.0, 376.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[31] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 662.0, 376.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[32] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 726.0, 376.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 0, 64
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[33] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 722.0, 382.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 0, 64
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 3
+[34] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 726.0, 376.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://82799209779866
+IMAGE RECT OFFSET: 768, 832
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 2
+[35] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 790.0, 376.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 64, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[36] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 786.0, 382.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 64, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 3
+[37] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 790.0, 376.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://82799209779866
+IMAGE RECT OFFSET: 768, 832
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 2
+[38] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 854.0, 376.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 224, 32
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[39] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 850.0, 382.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 224, 32
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 3
+[40] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 854.0, 376.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://82799209779866
+IMAGE RECT OFFSET: 768, 832
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 2
+[41] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 918.0, 376.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[42] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: -42.0, 376.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[43] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 22.0, 376.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 192, 32
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[44] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 18.0, 382.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 192, 32
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 3
+[45] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 22.0, 376.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://82799209779866
+IMAGE RECT OFFSET: 768, 832
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 2
+[46] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 86.0, 376.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[47] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 82.0, 382.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 3
+[48] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 86.0, 376.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://82799209779866
+IMAGE RECT OFFSET: 768, 832
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 2
+[49] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 214.0, -8.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 64, 32
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[50] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 210.0, -2.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 64, 32
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 3
+[51] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 214.0, 56.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 96, 32
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[52] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 210.0, 62.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 96, 32
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 3
+[53] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 470.0, 56.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 128, 32
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[54] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 466.0, 62.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 128, 32
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 3
+[55] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 406.0, 120.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://82799209779866
+IMAGE RECT OFFSET: 544, 32
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[56] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 402.0, 126.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://82799209779866
+IMAGE RECT OFFSET: 544, 32
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 3
+[57] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 470.0, 120.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://120565708911892
+IMAGE RECT OFFSET: 96, 416
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[58] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 466.0, 126.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://120565708911892
+IMAGE RECT OFFSET: 96, 416
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 3
+[59] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 790.0, 120.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 64, 32
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[60] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 786.0, 126.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 64, 32
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 3
+[61] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 150.0, 184.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 160, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[62] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 146.0, 190.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 160, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 3
+[63] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 150.0, 184.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://82799209779866
+IMAGE RECT OFFSET: 800, 832
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 2
+[64] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 214.0, 184.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[65] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 210.0, 190.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 3
+[66] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 214.0, 184.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://82799209779866
+IMAGE RECT OFFSET: 800, 832
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 2
+[67] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 278.0, 184.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[68] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 274.0, 190.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 3
+[69] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 278.0, 184.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://82799209779866
+IMAGE RECT OFFSET: 800, 832
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 2
+[70] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 342.0, 184.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 192, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[71] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 338.0, 190.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 192, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 3
+[72] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 342.0, 184.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://82799209779866
+IMAGE RECT OFFSET: 800, 832
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 2
+[73] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 406.0, 184.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://82799209779866
+IMAGE RECT OFFSET: 128, 864
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[74] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 402.0, 190.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://82799209779866
+IMAGE RECT OFFSET: 128, 864
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 3
+[75] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 406.0, 184.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://82799209779866
+IMAGE RECT OFFSET: 800, 832
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 2
+[76] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 470.0, 184.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 160, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[77] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 466.0, 190.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 160, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 3
+[78] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 470.0, 184.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://82799209779866
+IMAGE RECT OFFSET: 800, 832
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 2
+[79] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 534.0, 184.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[80] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 530.0, 190.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 3
+[81] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 534.0, 184.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://82799209779866
+IMAGE RECT OFFSET: 800, 832
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 2
+[82] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 598.0, 184.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[83] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 594.0, 190.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 3
+[84] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 598.0, 184.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://82799209779866
+IMAGE RECT OFFSET: 800, 832
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 2
+[85] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 662.0, 184.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[86] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 658.0, 190.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 3
+[87] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 662.0, 184.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://82799209779866
+IMAGE RECT OFFSET: 800, 832
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 2
+[88] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 726.0, 184.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[89] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 722.0, 190.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 3
+[90] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 726.0, 184.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://82799209779866
+IMAGE RECT OFFSET: 800, 832
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 2
+[91] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 790.0, 184.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 32, 64
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[92] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 786.0, 190.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 32, 64
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 3
+[93] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 790.0, 184.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://82799209779866
+IMAGE RECT OFFSET: 800, 832
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 2
+[94] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 854.0, 184.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[95] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 850.0, 190.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 3
+[96] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 854.0, 184.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://82799209779866
+IMAGE RECT OFFSET: 800, 832
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 2
+[97] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 918.0, 184.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+[98] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 914.0, 190.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 3
+[99] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: 918.0, 184.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://82799209779866
+IMAGE RECT OFFSET: 800, 832
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 2
+[100] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel
+CLASS: ImageLabel
+ABS POS: -42.0, 184.0 | SIZE: 64.0, 64.0
+IMAGE: rbxassetid://90817327856704
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 32, 32
+ZINDEX: 4
+--- IMAGE OBJECTS ---
+[1] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 214.0,-8.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[2] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 210.0,-2.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[3] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 214.0,56.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[4] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 470.0,56.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[5] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 210.0,62.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[6] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 466.0,62.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[7] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 406.0,120.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://82799209779866
+[8] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 470.0,120.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://120565708911892
+[9] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 790.0,120.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[10] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 402.0,126.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://82799209779866
+[11] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 466.0,126.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://120565708911892
+[12] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 786.0,126.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[13] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS -42.0,184.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[14] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS -42.0,184.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[15] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 22.0,184.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[16] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 22.0,184.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[17] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 86.0,184.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[18] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 150.0,184.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[19] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 150.0,184.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[20] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 214.0,184.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[21] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 214.0,184.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[22] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 278.0,184.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[23] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 278.0,184.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[24] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 342.0,184.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[25] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 342.0,184.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[26] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 406.0,184.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://82799209779866
+[27] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 406.0,184.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[28] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 470.0,184.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[29] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 470.0,184.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[30] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 534.0,184.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[31] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 534.0,184.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[32] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 598.0,184.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[33] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 598.0,184.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[34] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 662.0,184.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[35] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 662.0,184.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[36] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 726.0,184.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[37] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 726.0,184.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[38] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 790.0,184.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[39] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 790.0,184.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[40] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 854.0,184.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[41] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 854.0,184.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[42] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 918.0,184.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[43] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 918.0,184.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[44] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS -46.0,190.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[45] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 18.0,190.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[46] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 146.0,190.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[47] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 210.0,190.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[48] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 274.0,190.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[49] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 338.0,190.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[50] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 402.0,190.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://82799209779866
+[51] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 466.0,190.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[52] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 530.0,190.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[53] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 594.0,190.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[54] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 658.0,190.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[55] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 722.0,190.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[56] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 786.0,190.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[57] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 850.0,190.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[58] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 914.0,190.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[59] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS -42.0,248.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[60] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 22.0,248.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[61] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 22.0,248.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[62] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 86.0,248.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[63] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 150.0,248.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[64] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 150.0,248.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[65] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 214.0,248.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[66] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 278.0,248.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[67] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 342.0,248.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[68] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 342.0,248.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[69] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 406.0,248.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[70] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 406.0,248.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[71] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 470.0,248.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[72] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 470.0,248.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[73] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 534.0,248.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[74] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 598.0,248.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[75] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 662.0,248.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[76] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 726.0,248.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[77] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 790.0,248.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[78] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 854.0,248.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[79] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 918.0,248.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[80] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 18.0,254.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[81] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 146.0,254.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[82] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 338.0,254.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[83] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 402.0,254.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[84] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 466.0,254.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[85] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS -42.0,312.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[86] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 22.0,312.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[87] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 22.0,312.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[88] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 86.0,312.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[89] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 150.0,312.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[90] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 150.0,312.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[91] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 214.0,312.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[92] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 278.0,312.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[93] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 342.0,312.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[94] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 406.0,312.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[95] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 470.0,312.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[96] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 534.0,312.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[97] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 598.0,312.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[98] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 662.0,312.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[99] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 726.0,312.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[100] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 790.0,312.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[101] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 854.0,312.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[102] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 918.0,312.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[103] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 18.0,318.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[104] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 146.0,318.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[105] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS -42.0,376.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[106] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 22.0,376.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[107] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 22.0,376.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[108] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 86.0,376.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[109] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 86.0,376.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[110] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 150.0,376.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[111] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 150.0,376.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[112] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 214.0,376.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[113] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 278.0,376.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[114] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 342.0,376.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[115] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 406.0,376.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[116] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 470.0,376.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[117] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 534.0,376.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[118] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 598.0,376.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[119] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 662.0,376.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[120] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 726.0,376.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[121] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 726.0,376.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[122] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 790.0,376.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[123] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 790.0,376.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[124] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 854.0,376.0 | SIZE 64.0,64.0 | Z 2 | IMAGE rbxassetid://82799209779866
+[125] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 854.0,376.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[126] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 918.0,376.0 | SIZE 64.0,64.0 | Z 4 | IMAGE rbxassetid://90817327856704
+[127] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 18.0,382.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[128] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 82.0,382.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[129] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 146.0,382.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[130] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 722.0,382.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[131] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 786.0,382.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+[132] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.o9zbVJFD1.XahrScNwYb.ZPhf94D3u.ImageLabel | POS 850.0,382.0 | SIZE 64.0,64.0 | Z 3 | IMAGE rbxassetid://90817327856704
+
+========== CANDIDATE 5 ==========
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4
+CLASS: Frame
+ABS POS: -41.0, -58.0 | SIZE: 957.7, 420.4
+DESCENDANT IMAGE COUNT: 107
+--- DIRECT CHILDREN ---
+[1] rOGUzfYuEYS | Frame | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.rOGUzfYuEYS
+CLASS: Frame
+ABS POS: -41.0, -58.0 | SIZE: 957.7, 420.4
+[2] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: -41.0, -58.0 | SIZE: 957.7, 420.4
+IMAGE: 
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 0, 0
+ZINDEX: 1
+[3] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: -41.0, -58.0 | SIZE: 957.7, 420.4
+IMAGE: 
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 0, 0
+ZINDEX: 1
+[4] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 62.3, 4.6 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 0, 16
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[5] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 570.3, 7.0 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[6] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 500.0, 44.3 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[7] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 12.6, -27.5 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[8] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 339.6, 105.2 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[9] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 479.3, -55.2 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 32, 16
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[10] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 880.9, 67.4 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 0, 16
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[11] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 580.0, -61.5 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 16, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[12] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 175.7, 2.5 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 16, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[13] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 455.4, -42.2 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[14] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 830.5, -40.6 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[15] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 529.4, 76.6 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[16] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 372.3, 69.7 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 32, 16
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[17] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 236.5, 159.0 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[18] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 566.4, 184.2 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 16, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[19] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 688.5, 63.8 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[20] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 399.6, 55.6 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 32, 16
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[21] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 571.3, 42.4 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 0, 16
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[22] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 705.5, 84.7 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 32, 16
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[23] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 587.4, 75.3 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 0, 16
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[24] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 426.9, 110.5 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[25] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 366.8, 62.9 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 32, 16
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[26] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 342.2, 123.5 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 16, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[27] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 410.3, 133.6 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 32, 16
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[28] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 416.4, -58.6 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[29] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 871.4, 5.9 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[30] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 697.5, 40.6 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[31] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 648.0, 185.3 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[32] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 776.9, 84.7 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[33] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 262.0, 14.8 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 0, 16
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[34] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 311.7, 174.3 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[35] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 409.1, 190.2 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[36] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 687.1, 166.6 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[37] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 101.6, -43.0 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[38] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 468.7, 112.5 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[39] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 80.1, -56.2 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 16, 16
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[40] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 195.5, 81.1 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[41] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 86.7, 80.6 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[42] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 764.8, 149.2 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[43] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 633.5, -61.9 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 16, 16
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[44] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 9.4, 183.3 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[45] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 387.2, 0.1 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 32, 16
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[46] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 164.8, 175.1 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 0, 16
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[47] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 743.9, 134.9 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[48] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 544.7, -32.6 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 0, 16
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[49] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 495.4, 187.3 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[50] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 597.1, 92.4 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[51] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 139.9, -17.7 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 16, 16
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[52] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 815.2, 151.3 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 16, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[53] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 131.0, -34.0 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 32, 16
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[54] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 284.0, -12.1 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 32, 16
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[55] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 186.3, 118.9 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[56] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 538.6, 118.2 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 16, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[57] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 788.5, 127.0 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 16, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[58] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 135.1, 38.4 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 16, 16
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[59] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 21.5, 55.8 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 0, 16
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[60] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 367.6, 166.9 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 0, 16
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[61] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 588.6, 64.7 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[62] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 812.4, 52.7 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[63] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 182.2, 11.7 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[64] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 664.3, 142.0 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[65] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 104.4, 52.5 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[66] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 62.4, 146.2 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 0, 16
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[67] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 680.8, -30.6 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[68] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 197.1, 111.6 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 16, 16
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[69] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 839.1, 179.2 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 16, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[70] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 246.8, 82.1 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[71] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 605.0, 180.7 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[72] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 445.7, 3.6 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 16, 16
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[73] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 405.5, 144.6 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 16, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[74] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 386.7, 195.1 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 16, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[75] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 425.4, 42.0 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 32, 16
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[76] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 107.8, -29.0 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[77] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 677.5, -12.3 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 16, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[78] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 128.4, 87.2 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 16, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[79] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 843.0, 96.1 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[80] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 836.9, 89.9 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[81] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 616.4, 180.9 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[82] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 55.6, -33.5 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 32, 0
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[83] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 789.2, 82.4 | SIZE: 12.0, 12.0
+IMAGE: rbxassetid://97064231088799
+IMAGE RECT OFFSET: 16, 16
+IMAGE RECT SIZE: 16, 16
+ZINDEX: 1
+[84] Frame | Frame | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.Frame
+CLASS: Frame
+ABS POS: -190.6, -14.3 | SIZE: 1245.0, 67.0
+[85] Frame | Frame | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.Frame
+CLASS: Frame
+ABS POS: -242.6, 35.1 | SIZE: 1245.0, 67.0
+[86] Frame | Frame | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.Frame
+CLASS: Frame
+ABS POS: -163.6, 64.5 | SIZE: 1245.0, 67.0
+[87] Frame | Frame | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.Frame
+CLASS: Frame
+ABS POS: -41.0, -58.0 | SIZE: 0.0, 0.0
+[88] Frame | Frame | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.Frame
+CLASS: Frame
+ABS POS: -41.0, -58.0 | SIZE: 0.0, 0.0
+[89] Frame | Frame | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.Frame
+CLASS: Frame
+ABS POS: -41.0, -58.0 | SIZE: 0.0, 0.0
+[90] Frame | Frame | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.Frame
+CLASS: Frame
+ABS POS: -41.0, -58.0 | SIZE: 0.0, 0.0
+[91] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: -41.0, -58.0 | SIZE: 0.0, 0.0
+IMAGE: rbxassetid://111588880579840
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 0, 0
+ZINDEX: 1
+[92] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 93.0, -16.0 | SIZE: 344.0, 344.0
+IMAGE: rbxassetid://93450620908443
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 0, 0
+ZINDEX: 1
+[93] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 437.0, -16.0 | SIZE: 344.0, 344.0
+IMAGE: rbxassetid://93450620908443
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 0, 0
+ZINDEX: 1
+[94] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 625.5, 7.4 | SIZE: 113.0, 113.0
+IMAGE: rbxassetid://87151234682068
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 0, 0
+ZINDEX: 1
+[95] HOikdOh6E | Frame | Images: 9
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.HOikdOh6E
+CLASS: Frame
+ABS POS: -41.0, -58.0 | SIZE: 957.7, 420.4
+[96] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 527.0, 72.0 | SIZE: 265.0, 132.0
+IMAGE: rbxassetid://86309611888067
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 0, 0
+ZINDEX: 1
+[97] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: -187.0, 46.0 | SIZE: 145.0, 72.0
+IMAGE: rbxassetid://86309611888067
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 0, 0
+ZINDEX: 1
+[98] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: -250.0, -34.0 | SIZE: 264.0, 132.0
+IMAGE: rbxassetid://86309611888067
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 0, 0
+ZINDEX: 1
+[99] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: -243.0, 83.0 | SIZE: 215.0, 107.0
+IMAGE: rbxassetid://86309611888067
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 0, 0
+ZINDEX: 1
+[100] ImageLabel | ImageLabel | Images: 0
+OBJECT: Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel
+CLASS: ImageLabel
+ABS POS: 869.0, 56.0 | SIZE: 204.0, 102.0
+IMAGE: rbxassetid://86309611888067
+IMAGE RECT OFFSET: 0, 0
+IMAGE RECT SIZE: 0, 0
+ZINDEX: 1
+--- IMAGE OBJECTS ---
+[1] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 633.5,-61.9 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[2] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 580.0,-61.5 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[3] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 416.4,-58.6 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[4] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS -62.0,-58.0 | SIZE 672.0,42.0 | Z 1 | IMAGE rbxassetid://98067033205332
+[5] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS -41.0,-58.0 | SIZE 0.0,0.0 | Z 1 | IMAGE rbxassetid://111588880579840
+[6] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS -41.0,-58.0 | SIZE 957.7,420.4 | Z 1 | IMAGE 
+[7] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS -41.0,-58.0 | SIZE 957.7,420.4 | Z 1 | IMAGE 
+[8] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 610.0,-58.0 | SIZE 672.0,42.0 | Z 1 | IMAGE rbxassetid://98067033205332
+[9] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 1282.0,-58.0 | SIZE 672.0,42.0 | Z 1 | IMAGE rbxassetid://98067033205332
+[10] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 1954.0,-58.0 | SIZE 672.0,42.0 | Z 1 | IMAGE rbxassetid://98067033205332
+[11] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 80.1,-56.2 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[12] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 479.3,-55.2 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[13] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 101.6,-43.0 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[14] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 455.4,-42.2 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[15] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 830.5,-40.6 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[16] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS -250.0,-34.0 | SIZE 264.0,132.0 | Z 1 | IMAGE rbxassetid://86309611888067
+[17] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 131.0,-34.0 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[18] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 55.6,-33.5 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[19] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 544.7,-32.6 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[20] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 680.8,-30.6 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[21] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 107.8,-29.0 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[22] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 12.6,-27.5 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[23] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 377.0,-19.0 | SIZE 256.0,128.0 | Z 1 | IMAGE rbxassetid://86309611888067
+[24] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 139.9,-17.7 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[25] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 93.0,-16.0 | SIZE 344.0,344.0 | Z 1 | IMAGE rbxassetid://93450620908443
+[26] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 437.0,-16.0 | SIZE 344.0,344.0 | Z 1 | IMAGE rbxassetid://93450620908443
+[27] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 677.5,-12.3 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[28] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 284.0,-12.1 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[29] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 489.0,-11.0 | SIZE 238.0,119.0 | Z 1 | IMAGE rbxassetid://86309611888067
+[30] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 387.2,0.1 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[31] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 175.7,2.5 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[32] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 445.7,3.6 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[33] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 62.3,4.6 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[34] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 871.4,5.9 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[35] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 570.3,7.0 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[36] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 625.5,7.4 | SIZE 113.0,113.0 | Z 1 | IMAGE rbxassetid://87151234682068
+[37] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.HOikdOh6E.ImageLabel | POS -288.0,9.0 | SIZE 708.0,353.0 | Z 1 | IMAGE rbxassetid://75036303072350
+[38] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.HOikdOh6E.ImageLabel | POS 420.0,9.0 | SIZE 708.0,353.0 | Z 1 | IMAGE rbxassetid://75036303072350
+[39] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.HOikdOh6E.ImageLabel | POS 1128.0,9.0 | SIZE 708.0,353.0 | Z 1 | IMAGE rbxassetid://75036303072350
+[40] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 182.2,11.7 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[41] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 262.0,14.8 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[42] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 135.1,38.4 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[43] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 697.5,40.6 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[44] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 425.4,42.0 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[45] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 571.3,42.4 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[46] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 500.0,44.3 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[47] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS -187.0,46.0 | SIZE 145.0,72.0 | Z 1 | IMAGE rbxassetid://86309611888067
+[48] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 104.4,52.5 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[49] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 812.4,52.7 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[50] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 399.6,55.6 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[51] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 21.5,55.8 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[52] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 869.0,56.0 | SIZE 204.0,102.0 | Z 1 | IMAGE rbxassetid://86309611888067
+[53] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 366.8,62.9 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[54] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 688.5,63.8 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[55] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 588.6,64.7 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[56] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 880.9,67.4 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[57] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 372.3,69.7 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[58] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 527.0,72.0 | SIZE 265.0,132.0 | Z 1 | IMAGE rbxassetid://86309611888067
+[59] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 587.4,75.3 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[60] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 529.4,76.6 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[61] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 86.7,80.6 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[62] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 195.5,81.1 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[63] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 246.8,82.1 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[64] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 789.2,82.4 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[65] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS -243.0,83.0 | SIZE 215.0,107.0 | Z 1 | IMAGE rbxassetid://86309611888067
+[66] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 894.0,84.0 | SIZE 195.0,97.0 | Z 1 | IMAGE rbxassetid://86309611888067
+[67] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 705.5,84.7 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[68] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 776.9,84.7 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[69] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 128.4,87.2 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[70] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 836.9,89.9 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[71] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 597.1,92.4 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[72] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.HOikdOh6E.ImageLabel | POS -419.0,93.0 | SIZE 540.0,269.0 | Z 1 | IMAGE rbxassetid://90811853804194
+[73] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.HOikdOh6E.ImageLabel | POS 121.0,93.0 | SIZE 540.0,269.0 | Z 1 | IMAGE rbxassetid://90811853804194
+[74] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.HOikdOh6E.ImageLabel | POS 661.0,93.0 | SIZE 540.0,269.0 | Z 1 | IMAGE rbxassetid://90811853804194
+[75] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 843.0,96.1 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[76] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 339.6,105.2 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[77] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 426.9,110.5 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[78] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 197.1,111.6 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[79] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 468.7,112.5 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[80] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 538.6,118.2 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[81] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 186.3,118.9 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[82] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 342.2,123.5 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[83] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 788.5,127.0 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[84] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 410.3,133.6 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[85] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 743.9,134.9 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[86] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 664.3,142.0 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[87] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 405.5,144.6 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[88] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 62.4,146.2 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[89] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 764.8,149.2 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[90] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 815.2,151.3 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[91] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 236.5,159.0 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[92] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 687.1,166.6 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[93] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 367.6,166.9 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[94] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 311.7,174.3 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[95] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 164.8,175.1 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[96] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 839.1,179.2 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[97] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 605.0,180.7 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[98] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 616.4,180.9 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[99] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 9.4,183.3 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[100] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 566.4,184.2 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[101] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 648.0,185.3 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[102] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 495.4,187.3 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[103] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 409.1,190.2 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
+[104] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.HOikdOh6E.ImageLabel | POS -41.0,194.0 | SIZE 677.0,168.0 | Z 1 | IMAGE rbxassetid://140479229149593
+[105] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.HOikdOh6E.ImageLabel | POS 636.0,194.0 | SIZE 677.0,168.0 | Z 1 | IMAGE rbxassetid://140479229149593
+[106] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.HOikdOh6E.ImageLabel | POS 1313.0,194.0 | SIZE 677.0,168.0 | Z 1 | IMAGE rbxassetid://140479229149593
+[107] Players.yorakucai2.PlayerGui.GameGui.TQjdZc0qYK.JdeekV9TRP4.ImageLabel | POS 386.7,195.1 | SIZE 12.0,12.0 | Z 1 | IMAGE rbxassetid://97064231088799
